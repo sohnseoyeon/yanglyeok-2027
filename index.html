@@ -209,6 +209,17 @@
         }
       }
     </style>
+    <!-- Google Analytics: page visits and download-button clicks -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-62QFS3T0PX"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-62QFS3T0PX', {
+        allow_google_signals: false,
+        allow_ad_personalization_signals: false
+      });
+    </script>
   </head>
   <body>
     <canvas id="flock" aria-hidden="true"></canvas>
@@ -654,6 +665,14 @@
       DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
       FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
       OTHER DEALINGS IN THE FONT SOFTWARE.
+    </script>
+    <script>
+      document.getElementById('download').addEventListener('click', function () {
+        gtag('event', 'download_click', {
+          send_to: 'G-62QFS3T0PX',
+          file_name: 'Yanglyeok_2027.dmg'
+        });
+      });
     </script>
   </body>
 </html>
